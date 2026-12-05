@@ -1,0 +1,202 @@
+/* April Greiman: Women in Design
+   Same structure as the crocodiles stylesheet.
+   Palette (inspired by Greiman's New Wave colour):
+   Ink indigo  #23238E  (nav, headings, quote)
+   Hot magenta #D4006F  (main title, link hover)
+   Pale cyan   #D6F2F5  (light bands)
+   Yellow      #FFE14D  (nav hover, footer links)
+   Charcoal    #1E1E2E  (footer)                     */
+
+body {
+    background: #f7f7f7;
+    color: #333333;
+    font-family: "IBM Plex Sans", sans-serif;}
+
+section, header {
+    width: 80%;
+    max-width: 800px;
+    margin: auto;}
+
+/* Typography */
+
+h1, h2 {
+    font-family: "Space Grotesk", sans-serif;
+    letter-spacing: -0.02em;}
+
+h1, h2, blockquote {
+  color: #23238E;}
+
+h1 {font-size: 7.594rem;
+    line-height: 1;
+    font-weight: 700;
+    color: #D4006F;
+    margin: 5rem 0 1rem 0;}
+
+h2 {font-size: 2.250rem;
+    font-weight: 500;
+    margin: 6rem 0 2rem 0;}
+
+header h2 {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 300;
+    color: #333333;
+    font-style: italic;
+    letter-spacing: 0;
+    margin: 1rem 0 4rem 0;}
+
+header p
+    {font-family: "IBM Plex Sans", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #23238E;}
+
+p, blockquote {
+    margin-bottom: 1.5rem;
+    line-height: 1.6}
+
+blockquote {
+    font-family: "Space Grotesk", sans-serif;
+    line-height: 1.5;
+    font-size: 1.5rem;
+    hanging-punctuation: first;
+    text-indent: -0.6rem;
+    border-left: 6px solid #D4006F;
+    padding-left: 1.5rem;
+    margin: 4rem 0 2rem 0;
+    }
+
+blockquote cite {
+    display: block;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 1rem;
+    font-style: normal;
+    text-indent: 0;
+    color: #D4006F;}
+
+hr {
+    margin: 5rem 0 2rem 0;
+}
+
+img {
+    width: 100%;
+    display: block;}
+
+.gridimage {
+    display: grid;
+    column-gap: 20px;
+    row-gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    margin: 2rem 0;
+}
+
+.gridimage img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;}
+
+/*-- navigation --*/
+
+.responsivenav {
+    background: #23238E;
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+    font-size: 2rem;
+    color: #f7f7f7;
+    font-weight: 700;
+    padding-left: 35px;
+}
+
+#logo p {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+/*-- STYLING LINKS --*/
+
+a {
+    color: #23238E;
+    text-decoration: none;
+    border-bottom: 2px dotted;
+    font-weight: 600;}
+a:hover {
+    color: #D4006F;
+    transition: all 0.3s ease-in-out;}
+
+nav {
+    display: flex;
+    padding: 1.5rem 0;
+    font-size: 0.8rem;
+}
+
+nav ul {
+    text-align: right;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    list-style-type: none;
+    padding-right: 70px;
+}
+nav ul li {
+    display: inline;
+    margin: 5px;
+}
+nav a {
+    border-bottom: none;
+    text-decoration: none;
+    color: #f7f7f7;
+    padding: 10px;
+}
+
+nav a:hover {
+    color: #FFE14D;
+    transition: all 0.3s ease-in-out;
+}
+
+.light {
+    background: #D6F2F5;
+    padding: 3rem 0;
+}
+
+.books ul {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+.books li {
+    padding-bottom: 1rem;
+}
+
+footer {
+   background: #1E1E2E;
+   color: #f7f7f7;
+   text-align: center;
+   padding: 3rem 0;
+}
+footer a {
+    color: #FFE14D;}
+footer a:hover {
+    color: #f7f7f7;
+}
+
+/*-- SMALLER SCREENS (tablets and phones) --*/
+
+@media (max-width: 800px) {
+    .responsivenav {
+        flex-direction: column;
+        align-items: flex-start;}
+    #logo {padding-left: 20px;}
+    nav ul {
+        text-align: left;
+        padding: 0 10px;}
+    nav ul li {display: inline-block;}
+    h1 {font-size: 4rem;}
+}
+
+@media (max-width: 480px) {
+    section, header {width: 88%;}
+    h1 {font-size: 3rem;}
+    h2 {font-size: 1.75rem; margin-top: 4rem;}
+    header p, blockquote {font-size: 1.2rem;}
+}
