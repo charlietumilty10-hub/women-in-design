@@ -1,16 +1,8 @@
-/* April Greiman: Women in Design
-   Same structure as the crocodiles stylesheet.
-   Palette (inspired by Greiman's New Wave colour):
-   Ink indigo  #23238E  (nav, headings, quote)
-   Hot magenta #D4006F  (main title, link hover)
-   Pale cyan   #D6F2F5  (light bands)
-   Yellow      #FFE14D  (nav hover, footer links)
-   Charcoal    #1E1E2E  (footer)                     */
 
 body {
-    background: #f7f7f7;
-    color: #333333;
-    font-family: "IBM Plex Sans", sans-serif;}
+    background: #FAF8F2;
+    color: #111111;
+    font-family: "Inter", sans-serif;}
 
 section, header {
     width: 80%;
@@ -20,60 +12,71 @@ section, header {
 /* Typography */
 
 h1, h2 {
-    font-family: "Space Grotesk", sans-serif;
-    letter-spacing: -0.02em;}
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;}
 
 h1, h2, blockquote {
-  color: #23238E;}
+  color: #1B2A6B;}
 
 h1 {font-size: 7.594rem;
-    line-height: 1;
-    font-weight: 700;
-    color: #D4006F;
+    line-height: 0.95;
+    color: #E8341C;
     margin: 5rem 0 1rem 0;}
 
 h2 {font-size: 2.250rem;
-    font-weight: 500;
     margin: 6rem 0 2rem 0;}
 
 header h2 {
-    font-family: "IBM Plex Sans", sans-serif;
-    font-weight: 300;
-    color: #333333;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
     font-style: italic;
-    letter-spacing: 0;
+    text-transform: none;
+    font-size: 1.5rem;
+    color: #111111;
+    background: #FFD400;
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    transform: rotate(-2deg);
     margin: 1rem 0 4rem 0;}
 
 header p
-    {font-family: "IBM Plex Sans", sans-serif;
+    {font-family: "Inter", sans-serif;
     font-size: 1.5rem;
     font-weight: 300;
-    color: #23238E;}
+    color: #111111;}
 
 p, blockquote {
     margin-bottom: 1.5rem;
     line-height: 1.6}
 
 blockquote {
-    font-family: "Space Grotesk", sans-serif;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
     line-height: 1.5;
     font-size: 1.5rem;
     hanging-punctuation: first;
     text-indent: -0.6rem;
-    border-left: 6px solid #D4006F;
+    border-left: 8px solid #E8341C;
     padding-left: 1.5rem;
     margin: 4rem 0 2rem 0;
     }
 
 blockquote cite {
-    display: block;
-    font-family: "IBM Plex Sans", sans-serif;
+    display: inline-block;
+    font-family: "Courier Prime", monospace;
     font-size: 1rem;
+    font-weight: 400;
     font-style: normal;
     text-indent: 0;
-    color: #D4006F;}
+    color: #FAF8F2;
+    background: #111111;
+    padding: 0.2rem 0.6rem;}
 
 hr {
+    border: none;
+    border-top: 4px solid #111111;
     margin: 5rem 0 2rem 0;
 }
 
@@ -89,14 +92,10 @@ img {
     margin: 2rem 0;
 }
 
-.gridimage img {
-    aspect-ratio: 4 / 3;
-    object-fit: cover;}
-
 /*-- navigation --*/
 
 .responsivenav {
-    background: #23238E;
+    background: #111111;
     padding-bottom: 10px;
     display: flex;
     justify-content: space-between;
@@ -105,30 +104,31 @@ img {
 
 #logo {
     font-size: 2rem;
-    color: #f7f7f7;
-    font-weight: 700;
+    color: #FFD400;
     padding-left: 35px;
 }
 
 #logo p {
-    font-family: "Space Grotesk", sans-serif;
+    font-family: "Archivo Black", sans-serif;
+    text-transform: uppercase;
 }
 
 /*-- STYLING LINKS --*/
 
 a {
-    color: #23238E;
+    color: #1B2A6B;
     text-decoration: none;
     border-bottom: 2px dotted;
     font-weight: 600;}
 a:hover {
-    color: #D4006F;
+    color: #E8341C;
     transition: all 0.3s ease-in-out;}
 
 nav {
     display: flex;
     padding: 1.5rem 0;
-    font-size: 0.8rem;
+    font-size: 0.9rem;
+    font-family: "Courier Prime", monospace;
 }
 
 nav ul {
@@ -145,17 +145,17 @@ nav ul li {
 nav a {
     border-bottom: none;
     text-decoration: none;
-    color: #f7f7f7;
+    color: #FAF8F2;
     padding: 10px;
 }
 
 nav a:hover {
-    color: #FFE14D;
+    color: #FFD400;
     transition: all 0.3s ease-in-out;
 }
 
 .light {
-    background: #D6F2F5;
+    background: #FFD400;
     padding: 3rem 0;
 }
 
@@ -169,15 +169,15 @@ nav a:hover {
 }
 
 footer {
-   background: #1E1E2E;
-   color: #f7f7f7;
+   background: #1B2A6B;
+   color: #FAF8F2;
    text-align: center;
    padding: 3rem 0;
 }
 footer a {
-    color: #FFE14D;}
+    color: #FFD400;}
 footer a:hover {
-    color: #f7f7f7;
+    color: #FAF8F2;
 }
 
 /*-- SMALLER SCREENS (tablets and phones) --*/
@@ -191,12 +191,12 @@ footer a:hover {
         text-align: left;
         padding: 0 10px;}
     nav ul li {display: inline-block;}
-    h1 {font-size: 4rem;}
+    h1 {font-size: 3.5rem;}
 }
 
 @media (max-width: 480px) {
     section, header {width: 88%;}
-    h1 {font-size: 3rem;}
-    h2 {font-size: 1.75rem; margin-top: 4rem;}
+    h1 {font-size: 2.4rem;}
+    h2 {font-size: 1.5rem; margin-top: 4rem;}
     header p, blockquote {font-size: 1.2rem;}
 }

@@ -27,9 +27,9 @@
         margin: 1em auto;}
   
   .connections a:hover svg path {
-        fill: #FFE14D;
+        fill: #FFD400;
         transition: all 0.3s ease-in-out;}
   
   footer .connections a:hover svg path {
-          fill:  #FFE14D;
+          fill:  #E2231A;
           transition: all 0.3s ease-in-out;}
